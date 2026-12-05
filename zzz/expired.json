@@ -1,5 +1,107 @@
 [
     {
+        "code": "AGENTVRELEASE34",
+        "server": "Europe",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Polychrome×30",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4c/Item_Polychrome.png"
+            }
+        ],
+        "duration": {
+            "discovered": "December 1, 2026",
+            "valid": null,
+            "expired": "Unknown",
+            "notes": "Max usage limit reached"
+        },
+        "link": null
+    },
+    {
+        "code": "3BRINGER1202",
+        "server": "Asia",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Polychrome×120",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4c/Item_Polychrome.png"
+            }
+        ],
+        "duration": {
+            "discovered": "December 1, 2026",
+            "valid": null,
+            "expired": "December 2, 2026",
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "INKSHIFT33",
+        "server": "All",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Polychrome×20",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4c/Item_Polychrome.png"
+            },
+            {
+                "name": "Denny×2,222",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a2/Item_Denny.png"
+            }
+        ],
+        "duration": {
+            "discovered": "October 24, 2026",
+            "valid": null,
+            "expired": "December 2, 2026",
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "LEVELUP33",
+        "server": "All",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Polychrome×20",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4c/Item_Polychrome.png"
+            },
+            {
+                "name": "Denny×2,222",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a2/Item_Denny.png"
+            }
+        ],
+        "duration": {
+            "discovered": "October 24, 2026",
+            "valid": null,
+            "expired": "December 2, 2026",
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "HOLLOWRUN33",
+        "server": "All",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Polychrome×20",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4c/Item_Polychrome.png"
+            },
+            {
+                "name": "Denny×2,222",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a2/Item_Denny.png"
+            }
+        ],
+        "duration": {
+            "discovered": "October 23, 2026",
+            "valid": null,
+            "expired": "December 2, 2026",
+            "notes": null
+        },
+        "link": null
+    },
+    {
         "code": "SUNCHASER",
         "server": "All",
         "status": "expired",
