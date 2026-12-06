@@ -1,5 +1,65 @@
 [
     {
+        "code": "MIJIQ23V2437",
+        "server": "America, Europe, Asia, TW/HK/Macao",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Mora×10,000",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/8/84/Item_Mora.png"
+            },
+            {
+                "name": "Adventurer's Experience×10",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/0/07/Item_Adventurer%27s_Experience.png"
+            },
+            {
+                "name": "Fine Enhancement Ore×5",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/23/Item_Fine_Enhancement_Ore.png"
+            },
+            {
+                "name": "Stir-Fried Fish Noodles×5",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/9/98/Item_Stir-Fried_Fish_Noodles.png"
+            },
+            {
+                "name": "Jueyun Chili Chicken×5",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/7/72/Item_Jueyun_Chili_Chicken.png"
+            }
+        ],
+        "duration": {
+            "discovered": "November 4, 2026",
+            "valid": null,
+            "expired": "December 4, 2026",
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "ARCHONSANSWERS",
+        "server": "America, Europe, Asia, TW/HK/Macao",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Primogem×40",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
+            },
+            {
+                "name": "Hero's Wit×3",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/26/Item_Hero%27s_Wit.png"
+            },
+            {
+                "name": "Mora×30,000",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/8/84/Item_Mora.png"
+            }
+        ],
+        "duration": {
+            "discovered": "November 15, 2026",
+            "valid": null,
+            "expired": "November 26, 2026",
+            "notes": null
+        },
+        "link": null
+    },
+    {
         "code": "KEEPUPWITHMITYA",
         "server": "America, Europe, Asia, TW/HK/Macao",
         "status": "expired",
