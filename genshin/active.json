@@ -1,20 +1,24 @@
 [
     {
-        "code": "POYMANSXF877",
+        "code": "ANASTASYA",
         "server": "America, Europe, Asia, TW/HK/Macao",
         "status": "active",
         "rewards": [
             {
-                "name": "Primogem×20",
-                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
+                "name": "Mora×20,000",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/8/84/Item_Mora.png"
             },
             {
-                "name": "Geode of Replication×160",
-                "image": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Item_Geode_of_Replication.png"
+                "name": "Hero's Wit×2",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/26/Item_Hero%27s_Wit.png"
+            },
+            {
+                "name": "Mystic Enhancement Ore×2",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/5/55/Item_Mystic_Enhancement_Ore.png"
             }
         ],
         "duration": {
-            "discovered": "November 20, 2026",
+            "discovered": "December 4, 2026",
             "valid": null,
             "expired": null,
             "notes": null
@@ -22,33 +26,7 @@
         "link": null
     },
     {
-        "code": "ARCHONSANSWERS",
-        "server": "America, Europe, Asia, TW/HK/Macao",
-        "status": "active",
-        "rewards": [
-            {
-                "name": "Primogem×40",
-                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
-            },
-            {
-                "name": "Hero's Wit×3",
-                "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/26/Item_Hero%27s_Wit.png"
-            },
-            {
-                "name": "Mora×30,000",
-                "image": "https://static.wikia.nocookie.net/gensin-impact/images/8/84/Item_Mora.png"
-            }
-        ],
-        "duration": {
-            "discovered": "November 15, 2026",
-            "valid": null,
-            "expired": "November 26, 2026",
-            "notes": null
-        },
-        "link": null
-    },
-    {
-        "code": "QYJWFB784MFL",
+        "code": "BDDXLL2RKD9S",
         "server": "America, Europe, Asia, TW/HK/Macao",
         "status": "active",
         "rewards": [
@@ -62,7 +40,7 @@
             }
         ],
         "duration": {
-            "discovered": "November 8, 2026",
+            "discovered": "December 4, 2026",
             "valid": null,
             "expired": null,
             "notes": null
@@ -70,7 +48,73 @@
         "link": null
     },
     {
-        "code": "MIJIQ23V2437",
+        "code": "THEWORLDSHELOVES",
+        "server": "America, Europe, Asia, TW/HK/Macao",
+        "status": "active",
+        "rewards": [
+            {
+                "name": "Primogem×100",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
+            },
+            {
+                "name": "Mystic Enhancement Ore×10",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/5/55/Item_Mystic_Enhancement_Ore.png"
+            }
+        ],
+        "duration": {
+            "discovered": "December 4, 2026",
+            "valid": "December 7, 2026",
+            "expired": null,
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "CRYOARCHONAFS",
+        "server": "America, Europe, Asia, TW/HK/Macao",
+        "status": "active",
+        "rewards": [
+            {
+                "name": "Primogem×100",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
+            },
+            {
+                "name": "Hero's Wit×5",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/26/Item_Hero%27s_Wit.png"
+            }
+        ],
+        "duration": {
+            "discovered": "December 4, 2026",
+            "valid": "December 7, 2026",
+            "expired": null,
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "THEHEADMAID",
+        "server": "America, Europe, Asia, TW/HK/Macao",
+        "status": "active",
+        "rewards": [
+            {
+                "name": "Primogem×100",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
+            },
+            {
+                "name": "Mora×50,000",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/8/84/Item_Mora.png"
+            }
+        ],
+        "duration": {
+            "discovered": "December 4, 2026",
+            "valid": "December 7, 2026",
+            "expired": null,
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "AZHGG7H2ZQZS",
         "server": "America, Europe, Asia, TW/HK/Macao",
         "status": "active",
         "rewards": [
@@ -96,7 +140,51 @@
             }
         ],
         "duration": {
-            "discovered": "November 4, 2026",
+            "discovered": "November 25, 2026",
+            "valid": null,
+            "expired": null,
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "POYMANSXF877",
+        "server": "America, Europe, Asia, TW/HK/Macao",
+        "status": "active",
+        "rewards": [
+            {
+                "name": "Primogem×20",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
+            },
+            {
+                "name": "Geode of Replication×160",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Item_Geode_of_Replication.png"
+            }
+        ],
+        "duration": {
+            "discovered": "November 20, 2026",
+            "valid": null,
+            "expired": null,
+            "notes": null
+        },
+        "link": null
+    },
+    {
+        "code": "QYJWFB784MFL",
+        "server": "America, Europe, Asia, TW/HK/Macao",
+        "status": "active",
+        "rewards": [
+            {
+                "name": "Primogem×60",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Item_Primogem.png"
+            },
+            {
+                "name": "Adventurer's Experience×5",
+                "image": "https://static.wikia.nocookie.net/gensin-impact/images/0/07/Item_Adventurer%27s_Experience.png"
+            }
+        ],
+        "duration": {
+            "discovered": "November 8, 2026",
             "valid": null,
             "expired": null,
             "notes": null
