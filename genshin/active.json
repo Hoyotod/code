@@ -63,8 +63,8 @@
         ],
         "duration": {
             "discovered": "December 4, 2026",
-            "valid": "December 7, 2026",
-            "expired": null,
+            "valid": null,
+            "expired": "December 7, 2026",
             "notes": null
         },
         "link": null
@@ -85,8 +85,8 @@
         ],
         "duration": {
             "discovered": "December 4, 2026",
-            "valid": "December 7, 2026",
-            "expired": null,
+            "valid": null,
+            "expired": "December 7, 2026",
             "notes": null
         },
         "link": null
@@ -107,8 +107,8 @@
         ],
         "duration": {
             "discovered": "December 4, 2026",
-            "valid": "December 7, 2026",
-            "expired": null,
+            "valid": null,
+            "expired": "December 7, 2026",
             "notes": null
         },
         "link": null
