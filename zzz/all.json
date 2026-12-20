@@ -1,5 +1,23 @@
 [
     {
+        "code": "SUNBRINGERCOMBAT34",
+        "server": "America",
+        "status": "expired",
+        "rewards": [
+            {
+                "name": "Polychrome×50",
+                "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/4c/Item_Polychrome.png"
+            }
+        ],
+        "duration": {
+            "discovered": "December 5, 2026",
+            "valid": null,
+            "expired": "Unknown",
+            "notes": "Max usage limit reached"
+        },
+        "link": null
+    },
+    {
         "code": "AGENTVRELEASE34",
         "server": "Europe",
         "status": "expired",
